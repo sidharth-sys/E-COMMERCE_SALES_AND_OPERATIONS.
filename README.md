@@ -1,5 +1,7 @@
 "# E-COMMERCE_SALES_AND_OPERATIONS." 
 
+# E-Commerce Sales & Operations Dashboard
+
 ## Project Overview
 An interactive E-Commerce Sales Dashboard built using Microsoft Excel to analyse sales performance, product trends, customer preferences and business operations.
 
