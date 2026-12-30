@@ -1,5 +1,7 @@
 # E-Commerce Sales & Operations Dashboard
 
+https://github.com/sidharth-sys/E-COMMERCE_SALES_AND_OPERATIONS./blob/main/Dashboard.png?raw=true
+
 ## Project Overview
 An interactive E-Commerce Sales Dashboard built using Microsoft Excel to analyse sales performance, product trends, customer preferences and business operations.
 
