@@ -40,4 +40,4 @@ An interactive E-Commerce Sales Dashboard built using Microsoft Excel to analyse
 - Improve sales strategies in underperforming states and channels.
 
 ## Author
-**Sidharth**
+**Sidharth.**
