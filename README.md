@@ -1,5 +1,3 @@
-"# E-COMMERCE_SALES_AND_OPERATIONS." 
-
 # E-Commerce Sales & Operations Dashboard
 
 ## Project Overview
